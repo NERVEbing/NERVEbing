@@ -16,21 +16,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                219 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.76 % 
-🌆 Daytime                511 commits         ████████░░░░░░░░░░░░░░░░░   32.10 % 
-🌃 Evening                520 commits         ████████░░░░░░░░░░░░░░░░░   32.66 % 
-🌙 Night                  342 commits         █████░░░░░░░░░░░░░░░░░░░░   21.48 % 
+🌞 Morning                219 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+🌆 Daytime                512 commits         ████████░░░░░░░░░░░░░░░░░   32.14 % 
+🌃 Evening                520 commits         ████████░░░░░░░░░░░░░░░░░   32.64 % 
+🌙 Night                  342 commits         █████░░░░░░░░░░░░░░░░░░░░   21.47 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
 Monday                   222 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
-Tuesday                  261 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-Wednesday                291 commits         █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
-Thursday                 188 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
+Tuesday                  261 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
+Wednesday                291 commits         █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
+Thursday                 188 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
 Friday                   186 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
-Saturday                 250 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
-Sunday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Saturday                 251 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
+Sunday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
 ```
 
 
@@ -38,46 +38,46 @@ Sunday                   194 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    15 hrs 10 mins      █████████░░░░░░░░░░░░░░░░   34.73 % 
-Markdown                 11 hrs 43 mins      ███████░░░░░░░░░░░░░░░░░░   26.83 % 
-YAML                     5 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
-Bash                     3 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
-Rust                     2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
+Other                    15 hrs 56 mins      ████████░░░░░░░░░░░░░░░░░   32.91 % 
+Markdown                 14 hrs 10 mins      ███████░░░░░░░░░░░░░░░░░░   29.28 % 
+YAML                     6 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Bash                     2 hrs 49 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
+Rust                     2 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 23 mins      █████████░░░░░░░░░░░░░░░░   35.22 % 
-Codex CLI                13 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   30.79 % 
-Antigravity CLI          7 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.46 % 
-Copilot CLI              5 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
-Copilot                  1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
+VS Code                  17 hrs 41 mins      █████████░░░░░░░░░░░░░░░░   36.53 % 
+Antigravity CLI          11 hrs 23 mins      ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
+Codex CLI                9 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+Copilot CLI              7 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+Copilot                  2 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 39 hrs 16 mins (89.89%)
+⏱ AI Coding Time: 44 hrs 50 mins (92.61%)
 
-✍️ 23,479 lines written by AI, 575 lines written by hand (97.61% AI-written)
+✍️ 21,209 lines written by AI, 550 lines written by hand (97.47% AI-written)
 
-🔤 117,114,186 Input Tokens, 13,331,815 Output Tokens
+🔤 28,154,051 Input Tokens, 3,119,362 Output Tokens
 
-💵 $932.58 Estimated AI Cost This Week
+💵 $180.59 Estimated AI Cost This Week
 
-🧠 92 AI Sessions, 352 AI Prompts
+🧠 106 AI Sessions, 388 AI Prompts
 
-Gemini                   20,493 lines        █████████████████████░░░░   85.10 % 
-GPT                      3,547 lines         ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
-Opus                     42 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Gemini                   20,516 lines        ████████████████████████░   94.01 % 
+GPT                      1,265 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
+Opus                     42 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.61% of written lines came from AI
-📄 Detailed Prompter — average 657 characters per prompt
+🤖 AI-Driven — 97.47% of written lines came from AI
+📄 Detailed Prompter — average 598 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 3.18% of changed lines were hand-edited
+🚀 High AI Trust — 3.45% of changed lines were hand-edited
 ```
 
 
- Last Updated on 04/12/2026 03:31:31 UTC
+ Last Updated on 05/12/2026 11:05:47 UTC
 <!--END_SECTION:waka-->
