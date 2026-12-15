@@ -38,41 +38,42 @@ Sunday                   202 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    11 hrs 40 mins      ████████████░░░░░░░░░░░░░   48.74 % 
-Markdown                 6 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   25.41 % 
-YAML                     3 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-Bash                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
-TOML                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+Other                    10 hrs 28 mins      ████████████░░░░░░░░░░░░░   49.94 % 
+YAML                     4 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   20.25 % 
+Markdown                 3 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
+Bash                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+Go                       30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 1 min        █████████████████░░░░░░░░   66.90 % 
-Antigravity CLI          6 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   27.08 % 
-Codex CLI                1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+VS Code                  13 hrs 48 mins      ████████████████░░░░░░░░░   65.89 % 
+Antigravity CLI          6 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   31.08 % 
+Codex CLI                38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 21 hrs 25 mins (89.44%)
+⏱ AI Coding Time: 18 hrs 26 mins (87.98%)
 
-✍️ 103 lines written by AI, 341 lines written by hand (23.2% AI-written)
+✍️ 103 lines written by AI, 294 lines written by hand (25.94% AI-written)
 
-🔤 3,819,262 Input Tokens, 420,242 Output Tokens
+🔤 3,040,108 Input Tokens, 307,783 Output Tokens
 
-💵 $38.01 Estimated AI Cost This Week
+💵 $28.62 Estimated AI Cost This Week
 
-🧠 51 AI Sessions, 258 AI Prompts
+🧠 46 AI Sessions, 233 AI Prompts
 
 GPT                      103 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 23.2% of written lines came from AI
-📝 Concise Prompter — average 311 characters per prompt
+🧑‍💻 Mostly Hands-On — 25.94% of written lines came from AI
+📝 Concise Prompter — average 213 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 80.31% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 78.5% of changed lines were hand-edited
 ```
 
 
- Last Updated on 14/12/2026 17:55:45 UTC
+ Last Updated on 15/12/2026 22:02:44 UTC
 <!--END_SECTION:waka-->
