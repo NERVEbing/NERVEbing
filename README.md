@@ -38,43 +38,44 @@ Sunday                   203 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    14 hrs 47 mins      ███████████░░░░░░░░░░░░░░   42.14 % 
-Markdown                 11 hrs 23 mins      ████████░░░░░░░░░░░░░░░░░   32.47 % 
-YAML                     5 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.10 % 
-SSH Config               1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
-Makefile                 39 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
+Other                    16 hrs 2 mins       ██████████░░░░░░░░░░░░░░░   39.64 % 
+Markdown                 12 hrs 48 mins      ████████░░░░░░░░░░░░░░░░░   31.62 % 
+YAML                     6 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
+TOML                     1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
+SSH Config               1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
 
 🔥 Editors: 
-VS Code                  21 hrs 3 mins       ███████████████░░░░░░░░░░   60.01 % 
-Antigravity CLI          12 hrs 28 mins      █████████░░░░░░░░░░░░░░░░   35.56 % 
-Codex CLI                1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-Copilot CLI              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+VS Code                  22 hrs 49 mins      ██████████████░░░░░░░░░░░   56.36 % 
+Antigravity CLI          15 hrs 6 mins       █████████░░░░░░░░░░░░░░░░   37.30 % 
+Codex CLI                1 hr 59 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+Antigravity              32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Copilot CLI              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 44 mins (93.31%)
+⏱ AI Coding Time: 37 hrs 43 mins (93.2%)
 
-✍️ 127 lines written by AI, 90 lines written by hand (58.53% AI-written)
+✍️ 306 lines written by AI, 212 lines written by hand (59.07% AI-written)
 
-🔤 5,911,723 Input Tokens, 451,947 Output Tokens
+🔤 6,863,136 Input Tokens, 515,104 Output Tokens
 
-💵 $47.46 Estimated AI Cost This Week
+💵 $56.53 Estimated AI Cost This Week
 
-🧠 77 AI Sessions, 333 AI Prompts
+🧠 89 AI Sessions, 373 AI Prompts
 
-GPT                      127 lines           █████████████████████████   100.00 % 
+GPT                      307 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 58.53% of written lines came from AI
-📝 Concise Prompter — average 287 characters per prompt
+⚖️ Balanced with AI — 59.07% of written lines came from AI
+📝 Concise Prompter — average 316 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 53.48% of changed lines were hand-edited
+🚀 High AI Trust — 46.89% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 09:31:08 UTC
+ Last Updated on 22/12/2026 09:27:28 UTC
 <!--END_SECTION:waka-->
